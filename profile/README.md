@@ -6,6 +6,7 @@
     <a href="https://github.com/coding-products/dev-resources"><img alt="dev-resources" src="https://img.shields.io/badge/dev_resources-%E5%BC%80%E5%8F%91%E8%B5%84%E6%BA%90%E7%B4%A2%E5%BC%95-38BDF8?style=flat-square"></a>
     <a href="https://github.com/coding-products/cc-ai-tools"><img alt="cc-ai-tools" src="https://img.shields.io/badge/cc--ai--tools-%E5%90%AF%E5%8A%A8%E5%99%A8-818CF8?style=flat-square"></a>
     <a href="https://github.com/coding-products/cc-md-editor"><img alt="cc-md-editor" src="https://img.shields.io/badge/cc--md--editor-Markdown-38BDF8?style=flat-square"></a>
+    <a href="https://github.com/coding-products/lawyerch-sites"><img alt="lawyerch-sites" src="https://img.shields.io/badge/lawyerch--sites-%E4%B8%AA%E4%BA%BA%E7%AB%99%E6%A8%A1%E6%9D%BF-38BDF8?style=flat-square"></a>
   </p>
 </div>
 
@@ -30,13 +31,18 @@
 
 ### [cc-md-editor](https://github.com/coding-products/cc-md-editor)
 
-基于 md.doocs 二次开发的 Markdown 编辑器。
+基于 [doocs/md](https://github.com/doocs/md) 二次开发的 Markdown 编辑器。
+
+### [lawyerch-sites](https://github.com/coding-products/lawyerch-sites)
+
+律师个人网站与子站的 Astro 模板：配置驱动，支持英文切换、文章分类与资料下载。
 
 ## 从这里开始
 
 - 找开发资源 → [`dev-resources`](https://github.com/coding-products/dev-resources)
 - 看桌面端工程实践 → [`cc-ai-tools`](https://github.com/coding-products/cc-ai-tools)
 - 看编辑器实现 → [`cc-md-editor`](https://github.com/coding-products/cc-md-editor)
+- 做个人网站 → [`lawyerch-sites`](https://github.com/coding-products/lawyerch-sites)
 
 ## 原则
 
